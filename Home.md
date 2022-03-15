@@ -1,5 +1,7 @@
 Welcome to the Sidcord wiki!
 
+[Live Link](https://github.com/amoxley-dev/sidcord/wiki/home)
+
 # Sidcord Design Documents
 
 - [MVP List](https://github.com/amoxley-dev/sidcord/wiki/mvp-list)
