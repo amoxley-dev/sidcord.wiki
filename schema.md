@@ -1,4 +1,4 @@
-### users
+### `users`
 
 | **Column Name** | **Data Type** | **Details**             |
 |-----------------|---------------|-------------------------|
@@ -13,7 +13,7 @@
 - `email`, `username`, and `session_token` have unique constraint
 - `password` minimum length of 8
 
-### servers
+### `servers`
 
 | **Column Name** | **Data Type** | **Details**                  |
 |-----------------|---------------|------------------------------|
@@ -27,12 +27,12 @@
 - `owner_id` and `server_name` indexed
 - `owner_id` references `users`
 
-### channels
+### `channels`
 
 | **Column Name** | **Data Type** | **Details**                  |
 |-----------------|---------------|------------------------------|
 | `id`            | integer       | primary key, not null        |
-| `channel_name   | string        | not null                     |
+| `channel_name`   | string        | not null                     |
 | `server_id`     | integer       | foreign key, index, not null |
 | `created_at`    | datetime      | not null                     |
 | `updated_at`    | datetime      | not null                     |
@@ -40,7 +40,7 @@
 - `channel_name` has a not null constraint
 - `server_id` references `servers`
 
-### messages 
+### `messages` 
 
 | **Column Name** | **Data Type** | **Details**                  |
 |-----------------|---------------|------------------------------|
@@ -56,7 +56,7 @@
 - `channel_id` references `channels`
 - `parent_message_id` references `messages`
 
-### direct messages 
+### `direct_messages` 
 
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
@@ -70,7 +70,7 @@
 
 - `dm_id` references `conversations`
 
-### friendships 
+### `friendships` 
 
 | **Column Name** | **Data Type** | **Details**                  |
 |-----------------|---------------|------------------------------|
@@ -84,7 +84,7 @@
 - `status` indicates incoming, outgoing, and friends
 - `user_id` and `freind_id` references `users`
 
-### server memberships 
+### `server_memberships` 
 
 | **Column Name** | **Data Type** | **Details**                  |
 |-----------------|---------------|------------------------------|
@@ -96,29 +96,4 @@
 
 - `user_id` references `users`
 - `server_id` references `servers`
-
-### conversation memberships 
-
-| **Column Name**   | **Data Type** | **Details**                  |
-|-------------------|---------------|------------------------------|
-| `id`              | integer       | primary key, not null        |
-| `user_id`         | integer       | foreign key, index, not null |
-| `conversation_id` | integer       | foreign key, index, not null |
-| `created_at`      | datetime      | not null                     |
-| `updated_at`      | datetime      | not null                     |
-
-- `user_id` references `users`
-- `conversation_id` references `conversations`
-
-### conversations 
-
-| **Column Name** | **Data Type** | **Details**                  |
-|-----------------|---------------|------------------------------|
-| `id`            | integer       | primary key, not null        |
-| `owner_id`      | integer       | foreign key, index, not null |
-| `created_at`    | datetime      | not null                     |
-| `updated_at`    | datetime      | not null                     |
-
-- `owner_id` references `users`
-
 
