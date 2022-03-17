@@ -16,7 +16,7 @@
   * `ChannelIndex`
 * `/channels/new`
   * `ChannelForm`
-* `/channels/edit`
+* `/channels/:channelId/edit`
   * `ChannelForm`
 * `/messages/new`
   * `MessageForm`
