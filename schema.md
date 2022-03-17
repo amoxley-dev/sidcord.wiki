@@ -5,7 +5,7 @@
 | `id`              | integer       | primary key, not null   |
 | `username`        | string        | index, not null         |
 | `tag`             | integer       | not null, min: 4        |
-| `email`           | string        | unique, not null        |
+| `email`           | string        | unique, index, not null |
 | `password_digest` | string        | not null                |
 | `session_token`   | string        | unique, index, not null |
 | `created_at`      | datetime      | not null                |
