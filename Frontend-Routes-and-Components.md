@@ -4,7 +4,7 @@
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `SessionForm
+  * `SessionForm`
 * `/home`
   * `ServerIndex`
 * `/servers/new`
