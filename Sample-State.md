@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        username: "fakeUser",
+        handle: "fakeUser#0001",
         email: "faker@gmail.com",
         avatar: "faker.png",
         status: 'online'
