@@ -1,24 +1,24 @@
-#Frontend Routes
-* /
-  * splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /home
-  * ServerIndex
-* /servers/new
-  * ServerForm
-* /servers/edit
-  * ServerForm
-* /servers/:serverId
-  * MessageIndex
-  * ChannelIndex
-* /channels/new
-  * ChannelForm
-* /channels/edit
-  * ChannelForm
-* /messages/new
-  * MessageForm
-* /messages/:messageId/edit
-  * MessageForm
+# Frontend Routes
+* `/`
+  * `splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm
+* `/home`
+  * `ServerIndex`
+* `/servers/new`
+  * `ServerForm`
+* `/servers/edit`
+  * `ServerForm`
+* `/servers/:serverId`
+  * `MessageIndex`
+  * `ChannelIndex`
+* `/channels/new`
+  * `ChannelForm`
+* `/channels/edit`
+  * `ChannelForm`
+* `/messages/new`
+  * `MessageForm`
+* `/messages/:messageId/edit`
+  * `MessageForm`
