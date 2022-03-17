@@ -3,7 +3,8 @@
 | **Column Name** | **Data Type** | **Details**             |
 |-----------------|---------------|-------------------------|
 | `id`              | integer       | primary key, not null   |
-| `username`        | string        | unique, index, not null |
+| `username`        | string        | index, not null         |
+| `tag`             | integer       | not null                |
 | `email`           | string        | unique, not null        |
 | `password_digest` | string        | not null                |
 | `session_token`   | string        | unique, index, not null |
