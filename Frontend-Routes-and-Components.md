@@ -9,7 +9,7 @@
   * `ServerIndex`
 * `/servers/new`
   * `ServerForm`
-* `/servers/edit`
+* `/servers/:serverId/edit`
   * `ServerForm`
 * `/servers/:serverId`
   * `MessageIndex`
