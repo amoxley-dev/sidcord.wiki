@@ -29,7 +29,7 @@
 * POST /api/direct_messages - creates a direct message
 * PATCH /api/direct_messages/:id - edits a direct message
 * DELETE /api/direct_messages/:id - remove a direct message
-### server memberships
+### server_memberships
 * POST /api/server_memberships - creates a server membership
 * DELETE /api/server_memberships/:id - removes a server membership
 ### friendships
