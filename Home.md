@@ -1,6 +1,6 @@
 Welcome to the Sidcord wiki!
 
-[Live Link](https://github.com/amoxley-dev/sidcord/wiki/home)
+[Live Link](https://sidcord-1.herokuapp.com/#/)
 
 # Sidcord Design Documents
 
